@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil Saya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 0 20px;
+      background: #f9f9f9;
+      color: #333;
+      transition: background 0.3s, color 0.3s;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    img.profile-photo {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      border: 3px solid #555;
+      transition: transform 0.3s;
+    }
+    img.profile-photo:hover {
+      transform: scale(1.1);
+    }
+    h1, h2 {
+      color: #222;
+      transition: color 0.3s;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: white;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      table-layout: fixed;
+    }
+    th, td {
+      padding: 10px 8px;
+      border: 1px solid #ccc;
+      vertical-align: middle;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+    thead th {
+      background-color: #007BFF;
+      color: white;
+      text-align: center;
+      font-weight: 600;
+    }
+    tbody tr:nth-child(even) {
+      background-color: #f7faff;
+    }
+    td.hari {
+      text-align: center;
+      font-weight: bold;
+      background-color: #e3f2fd;
+      vertical-align: middle;
+      width: 10%;
+    }
+    td.waktu {
+      width: 15%;
+      text-align: center;
+    }
+    td.kode {
+      width: 10%;
+      text-align: center;
+    }
+    td.matkul {
+      width: 35%;
+      text-align: left;
+    }
+    td.sks, td.kelas, td.ruang {
+      width: 10%;
+      text-align: center;
+    }
+
+    /* Tombol */
+    .btn {
+      display: inline-block;
+      margin: 10px 5px;
+      padding: 8px 14px;
+      background: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    /* Mode Gelap */
+    body.dark-mode {
+      background: #222;
+      color: #eee;
+    }
+    body.dark-mode h1,
+    body.dark-mode h2 {
+      color: #fff; /* judul jadi putih agar jelas */
+    }
+    body.dark-mode table {
+      background: #333;
+    }
+    body.dark-mode thead th {
+      background: #444;
+    }
+    body.dark-mode td.hari {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="C:\Users\Michael\Downloads\fotoku.jpg" alt="Foto Profil" class="profile-photo" />
+    <h1>Nama Lengkap: Michael Garcia Atetha Ginting mahasiswa ilmu komputer staambuk 2024 KOM C</h1>
+    <p>NIM: 241401069</p>
+    <p>Kom: C</p>
+  </header>
+
+  <button class="btn" onclick="toggleDarkMode()">🌙 Ganti Tema</button>
+  <button class="btn" onclick="toggleJadwal()">📅 Tampilkan/Sembunyikan Jadwal</button>
+
+  <section>
+    <h2>Hobi</h2>
+    <p>Nonton, Main bola, Berenang, Main Game</p>
+  </section>
+
+  <section>
+    <h2>Motto Hidup</h2>
+    <p>"satu dicubit semua merasakan sakit"</p>
+  </section>
+
+  <section>
+    <h2>Perkenalan Singkat</h2>
+    <p>Halo, Nama saya Michael Garcia Atetha Ginting saya mahasis Ilmu Komputer USU stambuk 2024</p>
+  </section>
+
+  <section id="jadwalSection">
+    <h2>Jadwal Kuliah</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Hari</th>
+          <th>Waktu</th>
+          <th>Kode</th>
+          <th>Mata Kuliah</th>
+          <th>SKS</th>
+          <th>Kelas</th>
+          <th>Ruang</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Senin -->
+        <tr>
+          <td class="hari" rowspan="1">Senin</td>
+          <td class="waktu">13:00 - 14:40</td>
+          <td class="kode">MNJ1104</td>
+          <td class="matkul">Komputerisasi Ekonomi dan Bisnis</td>
+          <td class="sks">2</td>
+          <td class="kelas">KWU-A</td>
+          <td class="ruang">GL 2A</td>
+        </tr>
+
+        <!-- Selasa -->
+        <tr>
+          <td class="hari" rowspan="1">Selasa</td>
+          <td class="waktu">10:30 - 12:10</td>
+          <td class="kode">SAE3108</td>
+          <td class="matkul">IELTS Preparation</td>
+          <td class="sks">2</td>
+          <td class="kelas">PIK F</td>
+          <td class="ruang">D-101</td>
+        </tr>
+
+        <!-- Rabu -->
+        <tr>
+          <td class="hari" rowspan="2">Rabu</td>
+          <td class="waktu">08:00 - 10:30</td>
+          <td class="kode">ILK2109</td>
+          <td class="matkul">Struktur Data</td>
+          <td class="sks">3</td>
+          <td class="kelas">C</td>
+          <td class="ruang">D-104</td>
+        </tr>
+        <tr>
+          <td class="waktu">14:40 - 17:10</td>
+          <td class="kode">ILK2106</td>
+          <td class="matkul">Pemrograman Web</td>
+          <td class="sks">3</td>
+          <td class="kelas">C</td>
+          <td class="ruang">D-102</td>
+        </tr>
+
+        <!-- Jumat -->
+        <tr>
+          <td class="hari" rowspan="4">Jumat</td>
+          <td class="waktu">08:00 - 10:30</td>
+          <td class="kode">ILK2104</td>
+          <td class="matkul">Basis Data</td>
+          <td class="sks">3</td>
+          <td class="kelas">C</td>
+          <td class="ruang">D-101</td>
+        </tr>
+        <tr>
+          <td class="waktu">10:30 - 12:10</td>
+          <td class="kode">ILK2108</td>
+          <td class="matkul">Wirausaha Digital</td>
+          <td class="sks">2</td>
+          <td class="kelas">C</td>
+          <td class="ruang">-</td>
+        </tr>
+        <tr>
+          <td class="waktu">13:50 - 16:20</td>
+          <td class="kode">ILK1108</td>
+          <td class="matkul">Organisasi Arsitektur Komputer</td>
+          <td class="sks">3</td>
+          <td class="kelas">C</td>
+          <td class="ruang">D-102</td>
+        </tr>
+        <tr>
+          <td class="waktu">-</td>
+          <td class="kode">ILK2105</td>
+          <td class="matkul">Praktikum Basis Data</td>
+          <td class="sks">1</td>
+          <td class="kelas">C</td>
+          <td class="ruang">-</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+    function toggleJadwal() {
+      const jadwal = document.getElementById("jadwalSection");
+      jadwal.style.display = jadwal.style.display === "none" ? "block" : "none";
+    }
+  </script>
+</body>
+</html>
